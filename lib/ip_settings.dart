@@ -13,7 +13,7 @@ class _IpSettingsState extends State<IpSettings> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Color(0xFF663399),
-        title: Text(
+        title: const Text(
           'IP Settings',
           style: TextStyle(color: Colors.white),
         ),
